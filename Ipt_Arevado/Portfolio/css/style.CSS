@@ -1,0 +1,30 @@
+/* navbar style */
+nav{
+    background: rgb(240,122,118);
+    color: rgb(235,203,203);
+    padding: 15px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav ul li{
+    margin: 0-15px;
+}
+
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+nav ul li a:hover{
+    colo:#d74400;
+}
